@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="banner.png" width="100%" />
+  <img src="banner.png" width="55%" />
   <br>
   <h1><b>ShcDevC</b></h1>
 </div>
