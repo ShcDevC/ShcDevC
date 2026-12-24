@@ -11,4 +11,3 @@
 
 - **C++** — Junior+
 - **C** — Beginner
-- 
