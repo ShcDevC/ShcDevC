@@ -1,8 +1,8 @@
 
 <div align="center">
-  <img src="YOUR_BANNER_URL" width="100%" />
+  <img src="" width="100%" />
 
-  <h1><b>YOUR_USERNAME</b></h1>
+  <h1><b>ShcDevC</b></h1>
 </div>
 
 <br>
